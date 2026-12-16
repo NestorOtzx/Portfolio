@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0f0f">
+  <meta name="description" content="Hex Terrain Core is a deterministic Unity terrain generator built from axial hexagonal prisms, with five biomes, water, vegetation and streamed chunks.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hex Terrain Core — Procedural Biomes for Unity">
+  <meta property="og:description" content="Build deterministic worlds from six-sided terrain cells in Unity 6 and URP.">
+  <meta property="og:image" content="https://nestorotzx.github.io/Portfolio/hex-terrain-core/assets/seed-314159.webp">
+  <title>Hex Terrain Core — Nestor Ortiz</title>
+  <link rel="icon" href="../logos/n1.png" type="image/png">
+  <link rel="canonical" href="https://nestorotzx.github.io/Portfolio/hex-terrain-core/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="identity" href="../" aria-label="Nestor Ortiz portfolio home">
+      <img src="../logos/n1.png" alt="" width="34" height="34">
+      <span>NESTOR ORTIZ <span class="identity-detail">/ TERRAIN TOOLS</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#worlds">Worlds</a>
+      <a href="#setup">Setup</a>
+      <a class="nav-home" href="../">Portfolio <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PROCEDURAL TERRAIN · UNITY 6</p>
+        <h1 id="hero-title">Hex Terrain<br><em>Core</em></h1>
+        <p class="hero-lede">Build deterministic worlds from six-sided terrain cells.</p>
+        <p class="hero-body">A flexible terrain generator for Unity 6 and URP, with five distinct biomes, configurable relief, water, vegetation and on-demand chunk streaming.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#worlds">Explore the worlds <span aria-hidden="true">↓</span></a>
+          <span class="release-status"><i></i> Asset Store release in preparation</span>
+        </div>
+        <div class="spec-line"><span>AXIAL HEX GRID</span><b>·</b><span>SEEDED GENERATION</span><b>·</b><span>URP 17.3</span></div>
+      </div>
+      <figure class="hero-visual">
+        <img src="assets/seed-314159.webp" alt="Procedurally generated hex terrain with forest, desert, mountain and water regions, seed 314159" width="1280" height="720" fetchpriority="high">
+        <figcaption><span>SHOWCASE WORLD</span><span>SEED <strong>314159</strong></span></figcaption>
+      </figure>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="quick-facts" aria-label="Product specifications">
+      <div><strong>05</strong><span>biome profiles</span></div>
+      <div><strong>06</strong><span>neighbors per cell</span></div>
+      <div><strong>∞</strong><span>seeded layouts</span></div>
+      <div><strong>URP</strong><span>Unity 6 pipeline</span></div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">BUILT FOR WORLD BUILDERS</p>
+        <h2>One grid. <em>Room to explore.</em></h2>
+        <p>Design worlds with hexagonal columns and tune the systems around them from a single profile asset.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-wide">
+          <span class="feature-index">01 / WORLD</span>
+          <div class="feature-icon icon-seed" aria-hidden="true">✳</div>
+          <h3>Repeatable by seed</h3>
+          <p>Keep world samples stable across sessions and chunk load order. Independent random streams shape biomes, terrain, water, vegetation and materials.</p>
+          <span class="card-caption">SAME PROFILE + SEED = SAME WORLD</span>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02 / BIOMES</span>
+          <div class="biome-swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Five connected biomes</h3>
+          <p>Blend Forest, Desert, Mountains, Jungle and Pinewood with weighted patches, climate sampling or a hybrid layout.</p>
+          <span class="card-caption">PATCH · CLIMATE · HYBRID</span>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03 / STREAMING</span>
+          <div class="feature-icon icon-chunks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Finite or on demand</h3>
+          <p>Build a bounded map or stream axial chunks around a target with per-frame budgets and configurable loaded and unload limits.</p>
+          <span class="card-caption">CHUNKED · AXIAL · BUDGETED</span>
+        </article>
+        <article class="feature-card feature-wide feature-accent">
+          <span class="feature-index">04 / SYSTEMS</span>
+          <div class="feature-icon icon-landscape" aria-hidden="true">⌁</div>
+          <h3>Shape the surface</h3>
+          <p>Control elevation, ridges, dunes, lakes, rivers, shore cells and stylized vegetation. Edit cell heights, save overrides, pick cells with raycasts, and query walkable routes with A* pathfinding.</p>
+          <span class="card-caption">RELIEF · WATER · VEGETATION · EDITS · PATHS</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="world-gallery" id="worlds">
+      <div class="section-heading gallery-heading">
+        <p class="eyebrow">A DIFFERENT MAP FROM EVERY SEED</p>
+        <h2>Same rules.<br><em>New terrain.</em></h2>
+        <p>These sample worlds use the same profile with three deterministic seeds.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-main">
+          <img src="assets/seed-314159.webp" alt="Hex terrain sample world, seed 314159: lakes, sandy shores, forest and rocky highland" width="1280" height="720" loading="lazy">
+          <figcaption><strong>Continents &amp; waterways</strong><span>SEED 314159</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/seed-414162.webp" alt="A second generated hex terrain layout, seed 414162" width="1280" height="720" loading="lazy">
+          <figcaption><strong>New biome boundaries</strong><span>SEED 414162</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/seed-514165.webp" alt="A third generated hex terrain layout, seed 514165" width="1280" height="720" loading="lazy">
+          <figcaption><strong>Another world to shape</strong><span>SEED 514165</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section workflow" id="setup">
+      <div class="workflow-intro">
+        <p class="eyebrow">A SMALL RUNTIME SURFACE</p>
+        <h2>Configure it.<br><em>Then generate.</em></h2>
+        <p>Terrain settings live in a ScriptableObject profile. A generator component handles the world while your game controls when and where chunks load.</p>
+        <div class="compatibility"><span>EDITOR</span><strong>Unity 6.3</strong><b>·</b><span>RENDERING</span><strong>URP 17.3</strong></div>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Create a terrain profile</h3><p>Set the seed, map mode, biome layout, relief, water and decoration in the Inspector.</p></div></li>
+        <li><span>02</span><div><h3>Add the generator</h3><p>Attach <code>HexTerrainGenerator</code> to a GameObject and assign the profile.</p></div></li>
+        <li><span>03</span><div><h3>Use the runtime API</h3><p>Generate a finite map, stream around a target, sample cells or find a walkable route.</p></div></li>
+      </ol>
+      <aside class="release-card">
+        <div><span class="release-dot"></span><strong>ON THE WAY</strong></div>
+        <h3>Preparing for the Unity Asset Store</h3>
+        <p>The package is in development and store review preparation. Compatibility: Unity 6.3 with URP 17.3.</p>
+        <a href="../">Back to the portfolio <span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="../">NESTOR ORTIZ <span>· UNITY TOOLS</span></a>
+    <p>Procedural worlds, built cell by cell.</p>
+    <a href="#hero-title">Back to top ↑</a>
+  </footer>
+</body>
+</html>
