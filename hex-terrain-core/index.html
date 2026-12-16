@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0f0f">
-  <meta name="description" content="Hex Terrain Core is a deterministic Unity terrain generator built from axial hexagonal prisms, with five biomes, water, vegetation and streamed chunks.">
+  <meta name="description" content="Build deterministic hex-prism worlds in Unity 6 with five biomes, layered terrain, rivers, vegetation, chunk streaming and editable axial cells.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hex Terrain Core — Procedural Biomes for Unity">
-  <meta property="og:description" content="Build deterministic worlds from six-sided terrain cells in Unity 6 and URP.">
+  <meta property="og:description" content="Five biomes, layered hex terrain, water, vegetation and deterministic chunk generation for Unity 6 and URP.">
   <meta property="og:image" content="https://nestorotzx.github.io/Portfolio/hex-terrain-core/assets/seed-314159.webp">
   <title>Hex Terrain Core — Nestor Ortiz</title>
   <link rel="icon" href="../logos/n1.png" type="image/png">
@@ -24,6 +24,7 @@
     <nav aria-label="Main navigation">
       <a href="#features">Features</a>
       <a href="#worlds">Worlds</a>
+      <a href="#preview">Preview</a>
       <a href="#setup">Setup</a>
       <a href="support.html">Support</a>
       <a class="nav-home" href="../">Portfolio <span aria-hidden="true">↗</span></a>
@@ -35,8 +36,8 @@
       <div class="hero-copy">
         <p class="eyebrow"><span></span> PROCEDURAL TERRAIN · UNITY 6</p>
         <h1 id="hero-title">Hex Terrain<br><em>Core</em></h1>
-        <p class="hero-lede">Build deterministic worlds from six-sided terrain cells.</p>
-        <p class="hero-body">A flexible terrain generator for Unity 6 and URP, with five distinct biomes, configurable relief, water, vegetation and on-demand chunk streaming.</p>
+        <p class="hero-lede">Build deterministic worlds, one hex at a time.</p>
+        <p class="hero-body">Generate readable hexagonal landscapes for Unity 6 and URP. Shape five biomes with configurable relief, water, vegetation and on-demand chunk streaming.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#worlds">Explore the worlds <span aria-hidden="true">↓</span></a>
           <span class="release-status"><i></i> Asset Store release in preparation</span>
@@ -44,8 +45,8 @@
         <div class="spec-line"><span>AXIAL HEX GRID</span><b>·</b><span>SEEDED GENERATION</span><b>·</b><span>URP 17.3</span></div>
       </div>
       <figure class="hero-visual">
-        <img src="assets/seed-314159.webp" alt="Procedurally generated hex terrain with forest, desert, mountain and water regions, seed 314159" width="1280" height="720" fetchpriority="high">
-        <figcaption><span>SHOWCASE WORLD</span><span>SEED <strong>314159</strong></span></figcaption>
+        <img src="assets/terrain-hex-detail.webp" alt="Close showcase of hexagonal terrain cells, forest, desert, snowy peaks and water, seed 314159" width="1600" height="900" fetchpriority="high">
+        <figcaption><span>HEX CELL CLOSE-UP</span><span>SEED <strong>314159</strong></span></figcaption>
       </figure>
       <div class="hero-orbit orbit-one" aria-hidden="true"></div>
       <div class="hero-orbit orbit-two" aria-hidden="true"></div>
@@ -54,7 +55,7 @@
     <section class="quick-facts" aria-label="Product specifications">
       <div><strong>05</strong><span>biome profiles</span></div>
       <div><strong>06</strong><span>neighbors per cell</span></div>
-      <div><strong>∞</strong><span>seeded layouts</span></div>
+      <div><strong>32-bit</strong><span>seed space</span></div>
       <div><strong>URP</strong><span>Unity 6 pipeline</span></div>
     </section>
 
@@ -100,22 +101,50 @@
       <div class="section-heading gallery-heading">
         <p class="eyebrow">A DIFFERENT MAP FROM EVERY SEED</p>
         <h2>Same rules.<br><em>New terrain.</em></h2>
-        <p>These sample worlds use the same profile with three deterministic seeds.</p>
+        <p>One terrain profile, three saved seeds and distinct biome layouts.</p>
       </div>
       <div class="gallery-grid">
         <figure class="gallery-card gallery-main">
-          <img src="assets/seed-314159.webp" alt="Hex terrain sample world, seed 314159: lakes, sandy shores, forest and rocky highland" width="1280" height="720" loading="lazy">
+          <img src="assets/seed-314159.webp" alt="Hex terrain sample world, seed 314159: lakes, sandy shores, forest and rocky highland" width="1600" height="900" loading="lazy">
           <figcaption><strong>Continents &amp; waterways</strong><span>SEED 314159</span></figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="assets/seed-414162.webp" alt="A second generated hex terrain layout, seed 414162" width="1280" height="720" loading="lazy">
-          <figcaption><strong>New biome boundaries</strong><span>SEED 414162</span></figcaption>
+          <img src="assets/seed-8675309.webp" alt="A second generated hex terrain layout with snowy highland and lakes, seed 8675309" width="1600" height="900" loading="lazy">
+          <figcaption><strong>Snowfields &amp; lakes</strong><span>SEED 8675309</span></figcaption>
         </figure>
         <figure class="gallery-card">
-          <img src="assets/seed-514165.webp" alt="A third generated hex terrain layout, seed 514165" width="1280" height="720" loading="lazy">
-          <figcaption><strong>Another world to shape</strong><span>SEED 514165</span></figcaption>
+          <img src="assets/seed-20261214.webp" alt="A third generated hex terrain layout with forest, desert, mountain, snow and water, seed 20261214" width="1600" height="900" loading="lazy">
+          <figcaption><strong>Forest &amp; highland</strong><span>SEED 20261214</span></figcaption>
         </figure>
       </div>
+    </section>
+
+    <section class="section terrain-detail" aria-labelledby="detail-title">
+      <div class="detail-copy">
+        <p class="eyebrow">HEXES UP CLOSE</p>
+        <h2 id="detail-title">Made to read<br><em>cell by cell.</em></h2>
+        <p>Each terrain cell is a six-sided prism. The close view shows its top surface, stacked soil and stone walls, water edges and the neighboring cells that shape every ridge.</p>
+        <div class="detail-specs"><span>AXIAL CELLS</span><b>·</b><span>LAYERED SIDES</span><b>·</b><span>SEEDED MATERIALS</span></div>
+      </div>
+      <figure class="detail-visual">
+        <img src="assets/terrain-closeup.webp" alt="Closer view across layered hex faces, sandy biome, lakes and mixed forest" width="1600" height="900" loading="lazy">
+        <figcaption><span>SURFACE DETAIL</span><span>SEED <strong>314159</strong></span></figcaption>
+      </figure>
+    </section>
+
+    <section class="world-gallery teaser-section" id="preview" aria-labelledby="teaser-title">
+      <div class="section-heading gallery-heading teaser-heading">
+        <p class="eyebrow">A QUICK LOOK</p>
+        <h2 id="teaser-title">Worlds in <em>motion.</em></h2>
+        <p>See how different seeds reshape the biomes, terrain, water and vegetation.</p>
+      </div>
+      <figure class="teaser-frame">
+        <video controls preload="metadata" poster="marketing-assets/hex-terrain-core-teaser-cover.jpg" width="1920" height="1080" aria-label="Hex Terrain Core product teaser">
+          <source src="marketing-assets/hex-terrain-core-teaser-16x9.mp4" type="video/mp4">
+          Your browser does not support embedded video.
+        </video>
+        <figcaption><span>14.6 SEC · 1920 × 1080</span><a href="marketing-assets/hex-terrain-core-teaser-9x16.mp4" download>Download vertical cut ↗</a></figcaption>
+      </figure>
     </section>
 
     <section class="section workflow" id="setup">
@@ -141,7 +170,7 @@
 
   <footer class="site-footer">
     <a class="footer-brand" href="../">NESTOR ORTIZ <span>· UNITY TOOLS</span></a>
-    <p>Procedural worlds, built cell by cell.</p>
+    <p>Deterministic hex worlds, built cell by cell.</p>
     <a href="support.html">Support</a>
     <a href="#hero-title">Back to top ↑</a>
   </footer>
